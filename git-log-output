@@ -1,0 +1,25 @@
+commit 8019ba0b58550e79c4a0f7dca7af127ac445722a
+Author: Yousef <yoa7@njit.edu>
+Date:   Tue Feb 24 02:49:35 2026 -0500
+
+    Revert "add text file"
+    
+    This reverts commit 9bace46ed5d28295bc4832e76f87e4e427408d12.
+
+commit 9bace46ed5d28295bc4832e76f87e4e427408d12
+Author: Yousef <yoa7@njit.edu>
+Date:   Tue Feb 24 02:47:22 2026 -0500
+
+    add text file
+
+commit ecfb630c858fcee225ffcdaa2e86848ba32e8719
+Author: Yousef <yoa7@njit.edu>
+Date:   Tue Feb 24 02:40:27 2026 -0500
+
+    add this comment to os-release file
+
+commit b0e949c9496de6647c31634869f5325e4208967a
+Author: Yousef <yoa7@njit.edu>
+Date:   Tue Feb 24 02:37:26 2026 -0500
+
+    initial commit
